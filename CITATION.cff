@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite this release."
+type: software
+title: "CHST3-Mediated Chondroitin 6-O-Sulfation and Aggrecan Matrix Retention in Calcific Aortic Valve Stenosis"
+authors:
+  - family-names: Polloli
+    given-names: Hugo
+    orcid: "https://orcid.org/0009-0001-5903-5991"
+date-released: "2026-12-06"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/Hugo-Polloli/chst3-acan-cavs"
