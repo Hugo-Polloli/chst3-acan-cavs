@@ -1,0 +1,5 @@
+protein,protein_class,platform,project_id,qtl_type,variant_id,rsid,beta,p_exponent,coloc_h4_cavs,notes
+ACAN,Chondroitin sulfate proteoglycan (lectican),Olink Explore 3072,UKB_PPP_EUR,trans,10_72017943_TA_T,rs5786059,0.1232,-158,0.947,Primary CHST3 haplotype; lower CHST3 mRNA raises plasma ACAN
+ACAN,Chondroitin sulfate proteoglycan (lectican),Olink Explore 3072,UKB_PPP_EUR,trans,10_72051760_G_A,rs61852248,-0.0678,-92,0.0,Independent CHST3 haplotype; higher CHST3 mRNA lowers plasma ACAN
+NCAN,Chondroitin sulfate proteoglycan (lectican),Olink Explore 3072,UKB_PPP_EUR,trans,10_72028381_CAA_C,rs35942387,0.0575,-27,0.0,Primary CHST3 haplotype (PIP=0.995); second lectican substrate
+SPOCK2,Chondroitin/heparan sulfate proteoglycan (testican-2),SomaScan,Sun_2018,cis_regional,10_72083953_G_T,rs1245552,0.2269,-22,0.0,Independent SomaScan CSPG confirmation at 10q22.1 CHST3/SPOCK2 block

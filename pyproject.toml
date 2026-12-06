@@ -1,0 +1,11 @@
+[project]
+name = "cavs-chst3-acan-release"
+version = "0.1.0"
+description = "Reproducible genetic, proteome-wide trans-pQTL, and single-cell analysis of the CHST3 -> ACAN sulfation-retention axis in Calcific Aortic Valve Stenosis (CAVS)"
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.9.0",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "scipy>=1.13.0",
+]
